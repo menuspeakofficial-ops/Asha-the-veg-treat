@@ -1,0 +1,1016 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<meta name="theme-color" content="#0B1B2B">
+<title>Asha The Veg Treat · Jamkhed</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+/* ============ RESET & VARIABLES ============ */
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --saffron:#FF9933;--chilli:#E63946;--navy:#0B1B2B;--cream:#FFF8E7;
+  --cream-dim:#F5E6C8;--navy-light:#1B2F44;--gold:#FFD166;
+  --veg-green:#16A34A;--nonveg-red:#DC2626;
+  --shadow-sm:0 2px 8px rgba(11,27,43,.12);
+  --shadow-md:0 8px 24px rgba(11,27,43,.18);
+  --shadow-lg:0 16px 40px rgba(11,27,43,.24);
+  --r-sm:12px;--r-md:20px;--r-lg:32px;
+  --bounce:cubic-bezier(.34,1.56,.64,1);
+  --smooth:cubic-bezier(.22,.61,.36,1);
+}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  background:var(--cream);color:var(--navy);
+  font-family:'Poppins',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  line-height:1.55;min-height:100vh;overflow-x:hidden;padding-bottom:2rem;
+}
+h1,h2,h3,h4,h5,.brand,.hero-title,.section-title,.price{font-family:'Bricolage Grotesque','Poppins',system-ui,sans-serif;font-weight:800;letter-spacing:-.03em;line-height:1.15}
+a{color:inherit;text-decoration:none}
+button{font-family:'Poppins',sans-serif;cursor:pointer;background:none;border:none;color:inherit;transition:all .2s var(--smooth)}
+input,select,textarea{font-family:'Poppins',sans-serif;background:#fff;border:2px solid rgba(11,27,43,.12);color:var(--navy);border-radius:var(--r-sm);padding:.85rem 1.1rem;width:100%;outline:none;transition:border .2s,box-shadow .2s;font-size:.95rem}
+input:focus,select:focus,textarea:focus{border-color:var(--saffron);box-shadow:0 0 0 4px rgba(255,153,51,.2)}
+::placeholder{color:#8B9AAB}
+img{max-width:100%;display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
+
+/* ============ LAYOUT ============ */
+.container{max-width:1400px;margin:0 auto;padding:0 1.25rem}
+
+/* ============ HERO ============ */
+.hero{background:linear-gradient(145deg,var(--navy) 0%,var(--navy-light) 100%);border-radius:0 0 40px 40px;padding:1.5rem 0 3.5rem;margin-bottom:2rem;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-50%;right:-10%;width:500px;height:500px;background:radial-gradient(circle,rgba(255,153,51,.25) 0%,transparent 70%);border-radius:50%;pointer-events:none;animation:floatOrb 12s ease-in-out infinite}
+.hero::after{content:'';position:absolute;bottom:-30%;left:-5%;width:400px;height:400px;background:radial-gradient(circle,rgba(22,163,74,.2) 0%,transparent 70%);border-radius:50%;pointer-events:none;animation:floatOrb 15s ease-in-out infinite reverse}
+@keyframes floatOrb{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(30px,-30px) scale(1.1)}}
+
+.header{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;padding:.5rem 0 1rem;gap:1rem;position:relative;z-index:2}
+
+.brand-block{display:flex;flex-direction:column;gap:.25rem;color:var(--cream);text-shadow:0 2px 8px rgba(0,0,0,.3)}
+.brand-row{display:flex;align-items:center;gap:.6rem}
+.brand-row i{color:var(--saffron);font-size:1.8rem;filter:drop-shadow(0 0 12px rgba(255,153,51,.5))}
+
+.brand-lines{display:flex;flex-direction:column;gap:.2rem}
+.brand-en-line{
+  display:flex;align-items:baseline;flex-wrap:wrap;gap:1rem;
+  font-size:1.6rem;font-weight:800;letter-spacing:-.03em;line-height:1.15;
+}
+.brand-en-line .main-name{color:var(--cream)}
+.brand-en-line .sub-name{color:var(--gold);font-size:1.05rem;font-weight:700;letter-spacing:.01em}
+
+.brand-mr-line{
+  display:flex;align-items:baseline;flex-wrap:wrap;gap:1rem;
+  font-size:1.15rem;font-weight:600;line-height:1.2;
+}
+.brand-mr-line .main-name{color:var(--saffron)}
+.brand-mr-line .sub-name{color:var(--cream-dim);font-size:.92rem;font-weight:500;opacity:.95}
+
+.restaurant-info{display:flex;flex-wrap:wrap;gap:1rem;font-size:.82rem;color:var(--cream-dim);background:rgba(255,255,255,.08);backdrop-filter:blur(6px);padding:.6rem 1.2rem;border-radius:50px;border:1px solid rgba(255,153,51,.25)}
+.restaurant-info i{color:var(--saffron);margin-right:.35rem;width:1rem}
+
+/* ============ ANIMATED CENTER LOGO ============ */
+.hero-content{position:relative;z-index:2;text-align:center;padding:1.5rem 0 .5rem}
+
+.logo-stage{
+  display:flex;align-items:center;justify-content:center;
+  margin:0 auto 1.5rem;position:relative;width:100%;max-width:560px;min-height:240px;
+}
+.logo-orbit{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none}
+.logo-orbit::before,.logo-orbit::after{
+  content:'';position:absolute;border-radius:50%;border:1.5px dashed rgba(255,153,51,.35);
+}
+.logo-orbit::before{width:240px;height:240px;animation:spinSlow 20s linear infinite}
+.logo-orbit::after{width:320px;height:320px;border-style:solid;border-color:rgba(22,163,74,.25);animation:spinSlow 30s linear infinite reverse}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+
+.logo-orb{
+  position:absolute;width:14px;height:14px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--gold),var(--saffron));
+  box-shadow:0 0 20px rgba(255,153,51,.8),0 0 40px rgba(255,153,51,.4);
+}
+.logo-orb.o1{animation:orbit1 8s linear infinite}
+.logo-orb.o2{width:10px;height:10px;background:radial-gradient(circle at 30% 30%,#fff,#22C55E);box-shadow:0 0 18px rgba(34,197,94,.9);animation:orbit2 12s linear infinite reverse}
+.logo-orb.o3{width:8px;height:8px;background:radial-gradient(circle at 30% 30%,#fff,var(--gold));box-shadow:0 0 14px rgba(255,209,102,.9);animation:orbit3 10s linear infinite}
+@keyframes orbit1{from{transform:rotate(0deg) translateX(120px) rotate(0deg)}to{transform:rotate(360deg) translateX(120px) rotate(-360deg)}}
+@keyframes orbit2{from{transform:rotate(0deg) translateX(165px) rotate(0deg)}to{transform:rotate(360deg) translateX(165px) rotate(-360deg)}}
+@keyframes orbit3{from{transform:rotate(0deg) translateX(90px) rotate(0deg)}to{transform:rotate(360deg) translateX(90px) rotate(-360deg)}}
+
+.logo-core{
+  position:relative;z-index:3;
+  background:linear-gradient(145deg,rgba(255,255,255,.08),rgba(255,255,255,.02));
+  backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  border:1.5px solid rgba(255,153,51,.4);border-radius:32px;
+  padding:1.8rem 3rem;display:flex;flex-direction:column;align-items:center;gap:.4rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.4),0 0 0 1px rgba(255,153,51,.15) inset,0 0 60px rgba(255,153,51,.2);
+  animation:corePulse 4s ease-in-out infinite;overflow:hidden;
+}
+.logo-core::before{
+  content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;
+  background:linear-gradient(45deg,transparent 30%,rgba(255,153,51,.15) 50%,transparent 70%);
+  animation:shimmer 3.5s ease-in-out infinite;
+}
+@keyframes shimmer{0%{transform:translateX(-100%) rotate(45deg)}100%{transform:translateX(100%) rotate(45deg)}}
+@keyframes corePulse{0%,100%{box-shadow:0 20px 50px rgba(0,0,0,.4),0 0 0 1px rgba(255,153,51,.15) inset,0 0 60px rgba(255,153,51,.2)}50%{box-shadow:0 20px 50px rgba(0,0,0,.4),0 0 0 1px rgba(255,153,51,.3) inset,0 0 80px rgba(255,153,51,.35)}}
+
+.logo-mark img{
+  width:140px;height:140px;object-fit:contain;
+  filter:drop-shadow(0 0 16px rgba(255,153,51,.75));
+  border-radius:50%;background:rgba(255,255,255,.08);padding:6px;
+}
+
+.logo-name{
+  font-family:'Bricolage Grotesque','Poppins',sans-serif;font-weight:800;
+  font-size:clamp(1.85rem,5vw,2.65rem);letter-spacing:-.04em;line-height:1.05;
+  background:linear-gradient(120deg,#FFF8E7 20%,var(--saffron) 45%,var(--gold) 55%,#FFF8E7 80%);
+  background-size:200% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  animation:shineText 4s linear infinite;text-align:center;
+}
+@keyframes shineText{0%{background-position:200% 0}100%{background-position:-200% 0}}
+
+.logo-tag{
+  font-family:'Poppins',sans-serif;font-weight:500;font-size:.78rem;
+  letter-spacing:.22em;text-transform:uppercase;color:var(--saffron);opacity:.9;margin-top:.15rem;
+}
+.logo-tag .sep{display:inline-block;margin:0 .45rem;color:#22C55E}
+
+.hero-title{font-size:clamp(1.6rem,4.5vw,2.6rem);color:var(--cream);margin-bottom:.5rem;line-height:1.15;letter-spacing:-.03em}
+.hero-title .highlight{color:var(--saffron);position:relative;display:inline-block}
+.hero-title .highlight::after{content:'';position:absolute;bottom:.05em;left:0;right:0;height:.12em;background:var(--veg-green);border-radius:4px;transform:scaleX(.9);transition:transform .3s var(--bounce)}
+.hero-title:hover .highlight::after{transform:scaleX(1)}
+.hero-sub{font-size:1rem;color:var(--cream-dim);max-width:650px;margin:.6rem auto 1.4rem;font-weight:400;opacity:.92}
+.hero-notice{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:.8rem;background:rgba(255,255,255,.07);border:1px solid rgba(255,209,102,.3);padding:.55rem 1.2rem;border-radius:50px;color:var(--gold);font-size:.82rem;margin-bottom:1.5rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;align-items:center}
+.btn-primary{background:var(--saffron);color:var(--navy);font-weight:700;padding:.9rem 2.2rem;border-radius:60px;font-size:1rem;display:inline-flex;align-items:center;gap:.6rem;box-shadow:0 6px 20px rgba(255,153,51,.4);transition:transform .25s var(--bounce),box-shadow .25s;border:none}
+.btn-primary:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 10px 28px rgba(255,153,51,.55)}
+.btn-primary:active{transform:translateY(0) scale(.97)}
+.btn-outline{background:transparent;color:var(--cream);font-weight:600;padding:.9rem 2.2rem;border-radius:60px;font-size:1rem;display:inline-flex;align-items:center;gap:.6rem;border:2px solid rgba(255,248,231,.4);transition:all .25s var(--smooth)}
+.btn-outline:hover{border-color:var(--saffron);color:var(--saffron);background:rgba(255,153,51,.1)}
+.hero-badge{display:inline-flex;align-items:center;gap:.4rem;background:var(--veg-green);color:#fff;font-size:.75rem;font-weight:600;padding:.4rem 1rem;border-radius:40px;margin-bottom:.8rem;letter-spacing:.06em;text-transform:uppercase}
+
+/* ============ SEARCH & CATEGORIES ============ */
+.search-section{display:flex;flex-direction:column;gap:1rem;margin:0 0 2rem;position:relative;z-index:5}
+.search-wrapper{display:flex;align-items:center;background:#fff;border-radius:60px;border:2px solid rgba(11,27,43,.08);padding:.25rem .25rem .25rem 1.4rem;box-shadow:var(--shadow-sm);transition:box-shadow .3s,border .3s;max-width:680px;margin:0 auto;width:100%}
+.search-wrapper:focus-within{border-color:var(--saffron);box-shadow:0 0 0 5px rgba(255,153,51,.15),var(--shadow-md)}
+.search-wrapper i{color:var(--saffron);font-size:1.15rem}
+.search-wrapper input{border:none;background:transparent;box-shadow:none;padding:.85rem 1rem;font-size:1rem;color:var(--navy)}
+.search-wrapper input:focus{box-shadow:none}
+.search-wrapper button{background:var(--navy);color:var(--cream);font-weight:600;padding:.8rem 2rem;border-radius:60px;font-size:.95rem;transition:all .25s var(--smooth);white-space:nowrap;border:none}
+.search-wrapper button:hover{background:var(--saffron);color:var(--navy);transform:scale(1.02)}
+
+.categories{
+  display:flex;gap:.65rem;padding:.5rem .2rem .8rem;justify-content:center;flex-wrap:wrap;
+}
+.cat-btn{
+  background:#fff;border:2px solid rgba(11,27,43,.08);color:var(--navy);
+  padding:.6rem 1.25rem;border-radius:50px;font-size:.86rem;font-weight:600;
+  white-space:nowrap;transition:all .25s var(--bounce);
+  display:flex;align-items:center;gap:.45rem;box-shadow:var(--shadow-sm);
+}
+.cat-btn i{font-size:.85rem;color:var(--saffron);transition:color .2s,transform .3s var(--bounce)}
+.cat-btn:hover{border-color:var(--saffron);transform:translateY(-2px);box-shadow:var(--shadow-md)}
+.cat-btn.active{background:var(--navy);border-color:var(--navy);color:var(--cream);box-shadow:0 6px 20px rgba(11,27,43,.3)}
+.cat-btn.active i{color:var(--saffron);transform:scale(1.1)}
+
+/* ============ MENU ============ */
+.menu-section{margin-top:1rem}
+.section-header{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:1.5rem;flex-wrap:wrap;gap:.5rem}
+.section-title{font-size:2rem;color:var(--navy);display:flex;align-items:center;gap:.6rem}
+.section-title i{color:var(--veg-green);font-size:1.6rem}
+.section-sub{color:#5A6B7C;font-size:.92rem;font-weight:400}
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:1.6rem;margin:1.5rem 0 2.5rem}
+.menu-card{background:#fff;border-radius:var(--r-md);overflow:hidden;transition:transform .3s var(--bounce),box-shadow .3s var(--smooth);box-shadow:var(--shadow-sm);display:flex;flex-direction:column;border:1px solid rgba(11,27,43,.06);position:relative}
+.menu-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+
+.card-img-wrapper{position:relative;overflow:hidden;aspect-ratio:1/1;background:var(--cream-dim)}
+.card-img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--smooth)}
+.menu-card:hover .card-img{transform:scale(1.07)}
+
+.price-badge{position:absolute;top:.85rem;right:.85rem;background:var(--saffron);color:var(--navy);font-family:'Bricolage Grotesque','Poppins',sans-serif;font-weight:800;font-size:1.1rem;padding:.35rem .95rem;border-radius:50px;box-shadow:0 4px 14px rgba(11,27,43,.25);letter-spacing:-.02em;z-index:2}
+.cat-tag{position:absolute;top:.85rem;left:.85rem;background:var(--navy);color:#fff;font-size:.68rem;font-weight:600;padding:.3rem .85rem;border-radius:40px;text-transform:uppercase;letter-spacing:.04em;z-index:2;display:inline-flex;align-items:center;gap:.35rem}
+.diet-dot{width:8px;height:8px;border-radius:50%;display:inline-block}
+.diet-dot.veg{background:#22C55E;box-shadow:0 0 6px #22C55E}
+
+.card-content{padding:1.2rem 1.25rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-title-row{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:.25rem}
+.card-title{font-family:'Bricolage Grotesque','Poppins',sans-serif;font-weight:800;font-size:1.22rem;letter-spacing:-.02em;color:var(--navy);line-height:1.25}
+.card-title small{display:block;font-size:.88rem;font-weight:600;color:var(--chilli);letter-spacing:.01em;margin-top:.15rem;font-family:'Poppins',sans-serif}
+.card-desc{font-size:.85rem;color:#5A6B7C;margin:.45rem 0 .95rem;line-height:1.45;flex:1}
+.card-footer{display:flex;align-items:center;justify-content:space-between;gap:.75rem;margin-top:auto}
+.qty-control{display:flex;align-items:center;background:var(--cream);border-radius:50px;border:2px solid rgba(11,27,43,.1);overflow:hidden;transition:border .2s}
+.qty-control:hover{border-color:var(--saffron)}
+.qty-btn{padding:.45rem .85rem;font-size:1.2rem;font-weight:700;color:var(--navy);transition:background .15s,color .15s,transform .15s var(--bounce);line-height:1;display:flex;align-items:center;justify-content:center;min-width:36px}
+.qty-btn:hover{background:var(--saffron);color:var(--navy)}
+.qty-btn:active{transform:scale(.85)}
+.qty-value{padding:0 .2rem;font-weight:700;min-width:1.9rem;text-align:center;color:var(--navy);font-size:1rem;font-family:'Bricolage Grotesque','Poppins',sans-serif}
+.add-btn{background:var(--navy);color:var(--cream);font-weight:600;padding:.6rem 1.35rem;border-radius:50px;font-size:.88rem;transition:all .25s var(--bounce);display:flex;align-items:center;gap:.45rem;border:none;white-space:nowrap;box-shadow:0 4px 12px rgba(11,27,43,.15)}
+.add-btn:hover{background:var(--saffron);color:var(--navy);transform:scale(1.05);box-shadow:0 6px 18px rgba(255,153,51,.4)}
+.add-btn:active{transform:scale(.95)}
+
+/* ============ STICKY CART ============ */
+.sticky-cart{position:fixed;bottom:1.75rem;right:1.75rem;z-index:1000;background:var(--navy);border-radius:60px;padding:.85rem 1.6rem .85rem 1.8rem;display:flex;align-items:center;gap:.9rem;box-shadow:var(--shadow-lg),0 0 0 3px var(--saffron);cursor:pointer;transition:transform .3s var(--bounce),box-shadow .3s;color:var(--cream);font-weight:600;font-size:.95rem;border:none}
+.sticky-cart:hover{transform:scale(1.05) translateY(-3px);box-shadow:var(--shadow-lg),0 0 0 4px var(--saffron),0 0 24px rgba(255,153,51,.5)}
+.sticky-cart i{color:var(--saffron);font-size:1.35rem}
+.sticky-cart .cart-count{background:var(--saffron);color:var(--navy);border-radius:40px;padding:.15rem .75rem;font-weight:800;font-size:.9rem;font-family:'Bricolage Grotesque','Poppins',sans-serif}
+
+/* ============ CART PANEL ============ */
+.cart-panel{position:fixed;inset:0;display:flex;align-items:flex-end;justify-content:flex-end;pointer-events:none;z-index:2000;padding:1rem}
+.cart-panel.open{pointer-events:auto}
+.cart-overlay{position:absolute;inset:0;background:rgba(11,27,43,.55);backdrop-filter:blur(4px);opacity:0;transition:opacity .3s var(--smooth);pointer-events:none}
+.cart-panel.open .cart-overlay{opacity:1;pointer-events:auto}
+.cart-drawer{position:relative;width:100%;max-width:560px;max-height:92vh;background:#fff;border-radius:32px 32px 24px 24px;box-shadow:0 -12px 48px rgba(11,27,43,.25);padding:1.8rem 1.6rem 1.5rem;display:flex;flex-direction:column;transform:translateY(100%);transition:transform .4s var(--bounce);overflow-y:auto;pointer-events:auto;border-top:5px solid var(--saffron)}
+.cart-panel.open .cart-drawer{transform:translateY(0)}
+.cart-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:1.2rem}
+.cart-header h3{font-size:1.6rem;color:var(--navy);display:flex;align-items:center;gap:.6rem;font-family:'Bricolage Grotesque','Poppins',sans-serif;font-weight:800}
+.cart-header h3 i{color:var(--saffron);font-size:1.4rem}
+.close-cart{background:var(--cream);border-radius:50%;width:40px;height:40px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;color:var(--navy);transition:background .2s,transform .25s var(--bounce);border:none}
+.close-cart:hover{background:var(--chilli);color:#fff;transform:rotate(90deg) scale(1.1)}
+
+.cart-items{flex:1;overflow-y:auto;margin:.5rem 0 1rem;max-height:42vh;padding-right:.4rem}
+.cart-item{display:flex;gap:.9rem;align-items:center;padding:.85rem .9rem;margin-bottom:.65rem;background:var(--cream);border-radius:16px;border:1.5px solid rgba(11,27,43,.08);animation:fadeSlideIn .3s var(--smooth)}
+@keyframes fadeSlideIn{from{opacity:0;transform:translateX(10px)}to{opacity:1;transform:translateX(0)}}
+.cart-item-img{width:68px;height:68px;border-radius:14px;object-fit:cover;flex-shrink:0;background:var(--cream-dim);border:2px solid #fff;box-shadow:0 2px 8px rgba(11,27,43,.1)}
+.cart-item-info{display:flex;flex-direction:column;flex:1;min-width:0}
+.cart-item-title{font-weight:700;color:var(--navy);font-size:.98rem;line-height:1.25}
+.cart-item-marathi{font-size:.78rem;color:#7A8B9C;margin-bottom:.15rem}
+.cart-item-price{font-size:.85rem;color:var(--chilli);font-weight:700;margin-top:.15rem}
+.cart-item-qty{display:flex;align-items:center;gap:.4rem;background:#fff;border-radius:50px;padding:.2rem;border:2px solid rgba(11,27,43,.1);flex-shrink:0}
+.cart-item-qty button{background:transparent;border-radius:50%;width:32px;height:32px;display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--navy);font-size:1.15rem}
+.cart-item-qty button:hover{background:var(--saffron);color:var(--navy)}
+.cart-item-qty span{font-weight:700;min-width:1.6rem;text-align:center;font-size:1rem;color:var(--navy);font-family:'Bricolage Grotesque','Poppins',sans-serif}
+
+.cart-total-row{display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:1.15rem;padding:1rem 0;border-top:2px dashed rgba(11,27,43,.12);margin-top:.5rem}
+.cart-total-row span:first-child{font-family:'Bricolage Grotesque','Poppins',sans-serif;font-weight:700;color:var(--navy)}
+.cart-total-row span:last-child{color:var(--chilli);font-size:1.6rem;font-family:'Bricolage Grotesque','Poppins',sans-serif;font-weight:800}
+
+.checkout-section{margin:.8rem 0 .5rem}
+.checkout-section h4{font-size:1rem;color:var(--navy);margin-bottom:.8rem;font-weight:700;font-family:'Bricolage Grotesque','Poppins',sans-serif;display:flex;align-items:center}
+.delivery-toggle{display:flex;gap:.6rem;margin-bottom:1.1rem}
+.delivery-toggle button{flex:1;padding:.85rem;border-radius:50px;background:var(--cream);border:2px solid rgba(11,27,43,.08);color:#5A6B7C;font-weight:600;transition:all .25s var(--bounce);display:flex;align-items:center;justify-content:center;gap:.5rem;font-size:.9rem}
+.delivery-toggle button.active{background:var(--navy);border-color:var(--navy);color:var(--cream);box-shadow:0 6px 18px rgba(11,27,43,.25)}
+.delivery-toggle button.active i{color:var(--saffron)}
+.checkout-fields{display:flex;flex-direction:column;gap:.8rem;margin-bottom:1rem}
+.checkout-fields input,.checkout-fields textarea,.single-field input{background:var(--cream);border:2px solid rgba(11,27,43,.08)}
+
+.whatsapp-btn{background:#25D366;color:#fff;font-weight:700;padding:1.1rem;border-radius:60px;display:flex;align-items:center;justify-content:center;gap:.7rem;font-size:1.05rem;transition:all .3s var(--bounce);border:none;box-shadow:0 8px 24px rgba(37,211,102,.35);margin-top:.5rem}
+.whatsapp-btn:hover{background:#20BA5A;transform:translateY(-3px) scale(1.02)}
+.empty-cart{text-align:center;color:#8B9AAB;padding:2.5rem 1rem;font-size:.95rem;display:flex;flex-direction:column;align-items:center;gap:.8rem}
+.empty-cart i{font-size:2.5rem;color:var(--saffron);opacity:.5}
+
+/* ============ TOAST & FOOTER ============ */
+.toast{position:fixed;bottom:5.5rem;right:1.5rem;background:var(--navy);color:var(--cream);padding:.85rem 1.4rem;border-radius:50px;font-size:.9rem;font-weight:500;box-shadow:var(--shadow-lg);border-left:4px solid var(--saffron);z-index:3000;opacity:0;transform:translateY(20px);transition:opacity .3s,transform .3s var(--bounce);pointer-events:none;display:flex;align-items:center;gap:.6rem;max-width:calc(100vw - 3rem)}
+.toast.show{opacity:1;transform:translateY(0)}
+.toast i{color:var(--saffron)}
+
+.footer{text-align:center;padding:2rem 1rem 1rem;color:#64748B;font-size:.85rem;border-top:1px solid rgba(11,27,43,.08);margin-top:2rem;line-height:1.8}
+.footer strong{color:var(--navy)}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width:768px){
+  .hero{padding:1rem 0 2.5rem;border-radius:0 0 28px 28px}
+  .header{flex-direction:column;align-items:flex-start;gap:.8rem}
+  .brand-en-line{font-size:1.35rem;gap:.6rem}
+  .brand-en-line .sub-name{font-size:.95rem}
+  .brand-mr-line{font-size:1.05rem;gap:.6rem}
+  .brand-mr-line .sub-name{font-size:.85rem}
+  .brand-row i{font-size:1.5rem}
+  .restaurant-info{font-size:.75rem;padding:.5rem 1rem;gap:.7rem}
+  .menu-grid{grid-template-columns:1fr;gap:1.2rem}
+  .sticky-cart{bottom:1rem;right:1rem;padding:.7rem 1.3rem;font-size:.85rem}
+  .cart-drawer{padding:1.4rem 1rem 1rem;max-width:100%}
+  .categories{justify-content:flex-start}
+  .logo-mark img{width:110px;height:110px}
+  .logo-stage{min-height:200px}
+  .logo-orbit::before{width:190px;height:190px}
+  .logo-orbit::after{width:250px;height:250px}
+  @keyframes orbit1{from{transform:rotate(0deg) translateX(95px) rotate(0deg)}to{transform:rotate(360deg) translateX(95px) rotate(-360deg)}}
+  @keyframes orbit2{from{transform:rotate(0deg) translateX(125px) rotate(0deg)}to{transform:rotate(360deg) translateX(125px) rotate(-360deg)}}
+  @keyframes orbit3{from{transform:rotate(0deg) translateX(70px) rotate(0deg)}to{transform:rotate(360deg) translateX(70px) rotate(-360deg)}}
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <header class="header">
+      <div class="brand-block">
+        <div class="brand-row">
+          <i class="fas fa-utensils"></i>
+          <div class="brand-lines">
+            <div class="brand-en-line">
+              <span class="main-name">Asha The Veg Treat</span>
+              <span class="sub-name">A Division of Asha Bhel · Branch No. 2</span>
+            </div>
+            <div class="brand-mr-line">
+              <span class="main-name">आशा द व्हेज ट्रीट</span>
+              <span class="sub-name">आशा भेळची शाखा क्र. २ • जामखेड</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="restaurant-info">
+        <span><i class="fas fa-map-pin"></i> Jamkhed, Dist. Ahilyanagar (A. Nagar)</span>
+        <span><i class="fas fa-phone"></i> 8600222200 / 9226222200</span>
+      </div>
+    </header>
+
+    <div class="hero-content">
+      <div class="logo-stage" aria-label="Asha The Veg Treat Logo">
+        <div class="logo-orbit">
+          <span class="logo-orb o1"></span>
+          <span class="logo-orb o2"></span>
+          <span class="logo-orb o3"></span>
+        </div>
+        <div class="logo-core">
+          <div class="logo-mark">
+            <img src="img/logo.png" alt="Asha The Veg Treat Logo">
+          </div>
+          <div class="logo-name">Asha The Veg Treat</div>
+          <div class="logo-tag">100% Pure Veg <span class="sep">•</span> Jamkhed</div>
+        </div>
+      </div>
+
+      <div class="hero-badge"><i class="fas fa-leaf"></i> 100% Pure Vegetarian Restaurant</div>
+      <h1 class="hero-title">Fresh taste.<br><span class="highlight">Pure Veg</span> delight.</h1>
+      <p class="hero-sub">Breakfast, Special Misal, South Express, Tandoor Starters, Gavran Kala Masala, Paneer Khajana, Veg Bahar, Biryani, Mastani &amp; Desserts.</p>
+
+      <div class="hero-notice">
+        <span><i class="fas fa-cheese"></i> Extra Cheese / Pure Ghee: ₹30 Extra</span>
+        <span>•</span>
+        <span><i class="fas fa-globe"></i> www.ashabhel.in</span>
+      </div>
+
+      <div class="hero-cta">
+        <button class="btn-primary" id="heroOrderBtn"><i class="fas fa-shopping-bag"></i> Order now</button>
+        <button class="btn-outline" id="heroMenuBtn"><i class="fas fa-book-open"></i> View menu</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAIN -->
+<div class="container">
+  <div class="search-section" id="menuSection">
+    <div class="search-wrapper">
+      <i class="fas fa-search"></i>
+      <input type="text" id="searchInput" placeholder="Search Misal, Dosa, Paneer, Gavran Handi, Biryani, Mastani..." aria-label="Search menu">
+      <button id="searchBtn">Search</button>
+    </div>
+    <div class="categories" id="categoryContainer">
+      <button class="cat-btn active" data-category="all"><i class="fas fa-utensils"></i> सर्व पदार्थ</button>
+      <button class="cat-btn" data-category="breakfast"><i class="fas fa-coffee"></i> नाश्ता व मिसळ</button>
+      <button class="cat-btn" data-category="south"><i class="fas fa-stroopwafel"></i> साऊथ एक्सप्रेस</button>
+      <button class="cat-btn" data-category="papad"><i class="fas fa-cookie"></i> पापड व सूप</button>
+      <button class="cat-btn" data-category="starters"><i class="fas fa-fire"></i> स्टार्टर्स</button>
+      <button class="cat-btn" data-category="gavran"><i class="fas fa-pepper-hot"></i> गावरान काळा मसाला</button>
+      <button class="cat-btn" data-category="paneer"><i class="fas fa-cheese"></i> पनीर खजाना</button>
+      <button class="cat-btn" data-category="vegbahar"><i class="fas fa-leaf"></i> व्हेज बहार व स्वीट</button>
+      <button class="cat-btn" data-category="roti"><i class="fas fa-bread-slice"></i> रोटी व पराठा</button>
+      <button class="cat-btn" data-category="rice"><i class="fas fa-bowl-rice"></i> राईस, बिर्याणी व दाल</button>
+      <button class="cat-btn" data-category="dessert"><i class="fas fa-ice-cream"></i> मस्तानी व डेझर्ट</button>
+    </div>
+  </div>
+
+  <section class="menu-section">
+    <div class="section-header">
+      <h2 class="section-title"><i class="fas fa-bowl-food"></i> Our Menu</h2>
+      <span class="section-sub">Asha The Veg Treat, Branch No. 2, Jamkhed • Pure Veg</span>
+    </div>
+    <div class="menu-grid" id="menuGrid"></div>
+  </section>
+</div>
+
+<!-- STICKY CART -->
+<button class="sticky-cart" id="stickyCart" aria-label="Open cart">
+  <i class="fas fa-shopping-bag"></i>
+  <span>Cart</span>
+  <span class="cart-count" id="cartCount">0</span>
+</button>
+
+<!-- CART PANEL -->
+<div class="cart-panel" id="cartPanel" role="dialog" aria-modal="true" aria-label="Shopping cart">
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-drawer">
+    <div class="cart-header">
+      <h3><i class="fas fa-shopping-bag"></i> Your Order</h3>
+      <button class="close-cart" id="closeCart" aria-label="Close cart"><i class="fas fa-times"></i></button>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-total-row">
+      <span>Total</span>
+      <span id="cartTotal">₹0</span>
+    </div>
+
+    <div class="checkout-section">
+      <h4><i class="fas fa-motorcycle" style="color:var(--chilli);margin-right:.4rem;"></i> Order type</h4>
+      <div class="delivery-toggle" id="deliveryToggle">
+        <button class="active" data-type="takeaway"><i class="fas fa-chair"></i> Table / Takeaway</button>
+        <button data-type="delivery"><i class="fas fa-motorcycle"></i> Delivery</button>
+      </div>
+    </div>
+
+    <div class="checkout-section" id="takeawayFields">
+      <h4><i class="fas fa-hashtag" style="color:var(--chilli);margin-right:.4rem;"></i> Table Number / Parcel Name</h4>
+      <div class="single-field">
+        <input type="text" id="tableNumber" placeholder="e.g. Table 5 or Parcel">
+      </div>
+    </div>
+
+    <div class="checkout-section" id="deliveryFields" style="display:none;">
+      <h4><i class="fas fa-user" style="color:var(--chilli);margin-right:.4rem;"></i> Your Details</h4>
+      <div class="checkout-fields">
+        <input type="text" id="customerName" placeholder="Full name" autocomplete="name">
+        <input type="tel" id="customerPhone" placeholder="Phone number" autocomplete="tel" inputmode="tel">
+        <textarea id="customerAddress" rows="2" placeholder="Delivery address" autocomplete="street-address"></textarea>
+      </div>
+    </div>
+
+    <button class="whatsapp-btn" id="whatsappBtn">
+      <i class="fab fa-whatsapp"></i> Place order on WhatsApp
+    </button>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<footer class="footer">
+  <p><strong>Asha The Veg Treat (आशा द व्हेज ट्रीट) · A Division of Asha Bhel</strong></p>
+  <p>Branch No. 2, Jamkhed • Franchisee / Contact: 8600222200 / 9226222200</p>
+  <p>Email: ashathevegtreat@gmail.com • www.ashabhel.in</p>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ============ CONFIG ============ */
+  const WHATSAPP_NUMBER = '918600222200';
+
+  /* ============ MENU DATA (FROM JAMKHED MENUCARD DEC 26 PDF) ============ */
+  const menuItems = [
+    // --- BREAKFAST, FAST SPECIAL, AMRUTTULYA, FRIES & MISAL ---
+    { id:'bf1', name:'Poha', marathi:'पोहे', price:50, category:'breakfast', diet:'veg', desc:'Light & flavorful flattened rice breakfast', img:'img/poha.jpg' },
+    { id:'bf2', name:'Upama', marathi:'उपमा', price:50, category:'breakfast', diet:'veg', desc:'Warm semolina breakfast tempered with spices', img:'img/upama.jpg' },
+    { id:'bf3', name:'Misal', marathi:'मिसळ', price:100, category:'breakfast', diet:'veg', desc:'Spicy Maharashtrian sprouts misal with farsan & pav', img:'img/misal.jpg' },
+    { id:'bf4', name:'Sabudana Vada', marathi:'साबुदाना वडा', price:100, category:'breakfast', diet:'veg', desc:'Fast special crispy sago & peanut vadas', img:'img/sabudana_vada.jpg' },
+    { id:'bf5', name:'Sabudana Khichdi', marathi:'साबुदाना खिचडी', price:100, category:'breakfast', diet:'veg', desc:'Fast special soft tapioca pearl khichdi', img:'img/sabudana_khichdi.jpg' },
+    { id:'bf6', name:'Pure Ghee Khichdi', marathi:'साजुक तुपाची साबु. खिचडी', price:110, category:'breakfast', diet:'veg', desc:'Sabudana khichdi cooked in pure desi ghee', img:'img/sabudana_khichdi.jpg' },
+    { id:'bf7', name:'Finger Chips', marathi:'फिंगर चिप्स', price:150, category:'breakfast', diet:'veg', desc:'Fast special crispy salted potato finger chips', img:'img/french_fries.jpg' },
+    { id:'bf8', name:'Special Tea', marathi:'स्पेशल चहा', price:20, category:'breakfast', diet:'veg', desc:'Asha Amruttulya signature spiced tea', img:'img/tea.jpg' },
+    { id:'bf9', name:'Coffee', marathi:'कॉफी', price:30, category:'breakfast', diet:'veg', desc:'Hot frothy Amruttulya coffee', img:'img/coffee.jpg' },
+    { id:'bf10', name:'Fresh Milk', marathi:'दूध', price:50, category:'breakfast', diet:'veg', desc:'Warm fresh milk', img:'img/milk.jpg' },
+    { id:'bf11', name:'Salted French Fries', marathi:'सॉल्टेड फ्रेंच फ्राईज', price:150, category:'breakfast', diet:'veg', desc:'Classic golden crispy salted fries', img:'img/french_fries.jpg' },
+    { id:'bf12', name:'Peri Peri Fries', marathi:'पेरी पेरी फ्राईज', price:170, category:'breakfast', diet:'veg', desc:'Crispy fries tossed in tangy peri peri masala', img:'img/peri_peri_fries.jpg' },
+    { id:'bf13', name:'Cheese Peri Peri Fries', marathi:'चिज पेरी पेरी फ्राईज', price:210, category:'breakfast', diet:'veg', desc:'Peri peri fries loaded with melted cheese', img:'img/cheese_fries.jpg' },
+    { id:'bf14', name:'Special Misal Thali', marathi:'स्पेशल मिसळ थाळी', price:170, category:'breakfast', diet:'veg', desc:'Unlimited rassa, pav & taak for 1 person', img:'img/misal_thali.jpg' },
+    { id:'bf15', name:'Dahi Misal', marathi:'दही मिसळ', price:120, category:'breakfast', diet:'veg', desc:'Spicy misal topped with cool fresh curd', img:'img/dahi_misal.jpg' },
+    { id:'bf16', name:'Cheese Misal', marathi:'चीज मिसळ', price:150, category:'breakfast', diet:'veg', desc:'Hot misal loaded with grated cheese', img:'img/cheese_misal.jpg' },
+    { id:'bf17', name:'Amul Butter Misal', marathi:'अमूल बटर मिसळ', price:130, category:'breakfast', diet:'veg', desc:'Rich misal finished with Amul butter', img:'img/butter_misal.jpg' },
+
+    // --- SOUTH EXPRESS ---
+    { id:'st1', name:'Idli Sambar', marathi:'इडली सांबर', price:120, category:'south', diet:'veg', desc:'Soft steamed idlis served with sambar & chutney', img:'img/idli_sambar.jpg' },
+    { id:'st2', name:'Medu Vada Sambar', marathi:'मेदुवडा सांबर', price:130, category:'south', diet:'veg', desc:'Crispy urad dal vadas with hot sambar', img:'img/medu_vada.jpg' },
+    { id:'st3', name:'Idli Medu Wada Sambar', marathi:'इडली मेदुवडा सांबर', price:150, category:'south', diet:'veg', desc:'Combo of soft idli & crispy medu vada with sambar', img:'img/idli_vada.jpg' },
+    { id:'st4', name:'Masala Dosa', marathi:'मसाला डोसा', price:140, category:'south', diet:'veg', desc:'Crispy crepe stuffed with spiced potato bhaji', img:'img/masala_dosa.jpg' },
+    { id:'st5', name:'Cut Dosa', marathi:'कट डोसा', price:150, category:'south', diet:'veg', desc:'Spicy street-style cut dosa with chutney & sambar', img:'img/cut_dosa.jpg' },
+    { id:'st6', name:'Sada Dosa', marathi:'सादा डोसा', price:120, category:'south', diet:'veg', desc:'Classic plain crispy dosa', img:'img/sada_dosa.jpg' },
+    { id:'st7', name:'Paper Dosa', marathi:'पेपर डोसा', price:160, category:'south', diet:'veg', desc:'Extra thin & long crispy paper dosa', img:'img/paper_dosa.jpg' },
+    { id:'st8', name:'Loni Sponge Dosa', marathi:'लोणी स्पंज डोसा', price:150, category:'south', diet:'veg', desc:'Soft spongy dosa topped with white butter', img:'img/loni_dosa.jpg' },
+    { id:'st9', name:'Asha Special Dosa', marathi:'आशा स्पेशल डोसा', price:150, category:'south', diet:'veg', desc:'House special signature stuffed dosa', img:'img/masala_dosa.jpg' },
+    { id:'st10', name:'Cheese Dosa', marathi:'चिज डोसा', price:160, category:'south', diet:'veg', desc:'Crispy dosa loaded with melted cheese', img:'img/cheese_dosa.jpg' },
+    { id:'st11', name:'Onion Uttapa', marathi:'ओनियन उत्तप्पा', price:120, category:'south', diet:'veg', desc:'Thick savory pancake topped with chopped onions', img:'img/onion_uttapa.jpg' },
+    { id:'st12', name:'Onion Tomato Uttapa', marathi:'ओनियन टमाटर उत्तप्पा', price:120, category:'south', diet:'veg', desc:'Uttapa topped with fresh onions & tomatoes', img:'img/uttapa.jpg' },
+    { id:'st13', name:'Cheese Onion Uttapa', marathi:'चीज ओनियन उत्तप्पा', price:150, category:'south', diet:'veg', desc:'Onion uttapa topped with generous cheese', img:'img/cheese_uttapa.jpg' },
+    { id:'st14', name:'Amul Butter Onion Uttapa', marathi:'अ. बटर ओनियन उत्तप्पा', price:170, category:'south', diet:'veg', desc:'Onion uttapa cooked in Amul butter', img:'img/onion_uttapa.jpg' },
+    { id:'st15', name:'Plain Uttapa', marathi:'प्लेन उत्तप्पा', price:110, category:'south', diet:'veg', desc:'Classic soft plain uttapa', img:'img/plain_uttapa.jpg' },
+    { id:'st16', name:'Tomato Omlette', marathi:'टोमॅटो ऑम्लेट', price:100, category:'south', diet:'veg', desc:'Pure veg besan & tomato savory pancake', img:'img/tomato_omlette.jpg' },
+
+    // --- PAPAD & SOUP ---
+    { id:'pp1', name:'Papad (Roasted/Fried)', marathi:'पापड (रोस्टेड/फ्राईड)', price:30, category:'papad', diet:'veg', desc:'Crispy roasted or fried urad papad', img:'img/fry_papad.jpg' },
+    { id:'pp2', name:'Masala Papad', marathi:'मसाला पापड', price:40, category:'papad', diet:'veg', desc:'Fried papad topped with spiced onion, tomato & sev', img:'img/masala_papad.jpg' },
+    { id:'pp3', name:'Roasted Masala Papad', marathi:'रोस्टेड मसाला पापड', price:50, category:'papad', diet:'veg', desc:'Flame-roasted papad with tangy masala topping', img:'img/masala_papad.jpg' },
+    { id:'pp4', name:'Nachani Papad', marathi:'नाचणी पापड', price:50, category:'papad', diet:'veg', desc:'Healthy crispy finger millet papad', img:'img/fry_papad.jpg' },
+    { id:'pp5', name:'Nachani Masala Papad', marathi:'नाचणी मसाला पापड', price:60, category:'papad', diet:'veg', desc:'Nachani papad topped with masala onion & tomato', img:'img/masala_papad.jpg' },
+    { id:'pp6', name:'Cheese Papad', marathi:'चीज पापड', price:50, category:'papad', diet:'veg', desc:'Crispy papad topped with grated cheese', img:'img/cheese_papad.jpg' },
+    { id:'pp7', name:'Cheese Masala Papad', marathi:'चीज मसाला पापड', price:70, category:'papad', diet:'veg', desc:'Masala papad generously topped with cheese', img:'img/cheese_papad.jpg' },
+    { id:'pp8', name:'Butter Masala Papad', marathi:'बटर मसाला पापड', price:60, category:'papad', diet:'veg', desc:'Buttery crispy masala papad', img:'img/masala_papad.jpg' },
+    { id:'sp1', name:'Green Coriander Soup', marathi:'ग्रीन कॉरीअंडर सूप', price:150, category:'papad', diet:'veg', desc:'Refreshing hot fresh coriander soup', img:'img/soup_coriander.jpg' },
+    { id:'sp2', name:'Tomato Soup', marathi:'टोमॅटो सुप', price:160, category:'papad', diet:'veg', desc:'Classic creamy roasted tomato soup', img:'img/soup_tomato.jpg' },
+    { id:'sp3', name:'Manchow Soup', marathi:'मन्चाव सुप', price:150, category:'papad', diet:'veg', desc:'Spicy Indo-Chinese soup with crispy noodles', img:'img/soup_manchow.jpg' },
+    { id:'sp4', name:'Hot & Sour Soup', marathi:'हॉट अॅण्ड सोर सुप', price:130, category:'papad', diet:'veg', desc:'Tangy & peppery vegetable soup', img:'img/soup_hot_sour.jpg' },
+    { id:'sp5', name:'Lemon Coriander Soup', marathi:'लेमन कोरीयंडर सुप', price:160, category:'papad', diet:'veg', desc:'Zesty lemon & coriander clear veg soup', img:'img/soup_coriander.jpg' },
+    { id:'sp6', name:'Sweet Corn Soup', marathi:'स्विट कॉर्न सुप', price:150, category:'papad', diet:'veg', desc:'Mild & comforting sweet corn vegetable soup', img:'img/soup_corn.jpg' },
+
+    // --- TANDOOR, CHINESE & INDIAN STARTERS ---
+    { id:'sr1', name:'Dahi Khasta Kabab', marathi:'दही खास्ता कबाब', price:220, category:'starters', diet:'veg', desc:'Crispy spiced hung-curd kababs', img:'img/dahi_kabab.jpg' },
+    { id:'sr2', name:'Paneer Dum Kabab', marathi:'पनीर दम कबाब', price:310, category:'starters', diet:'veg', desc:'Slow-roasted marinated paneer kababs', img:'img/paneer_tikka.jpg' },
+    { id:'sr3', name:'Paneer Sholay Kabab', marathi:'पनीर शोले कबाब', price:300, category:'starters', diet:'veg', desc:'Fiery spiced char-grilled paneer skewers', img:'img/paneer_tikka.jpg' },
+    { id:'sr4', name:'Paneer Garlic Kabab', marathi:'पनीर गार्लिक कबाब', price:310, category:'starters', diet:'veg', desc:'Roasted garlic flavored paneer tikka', img:'img/paneer_tikka.jpg' },
+    { id:'sr5', name:'Paneer Chatpata', marathi:'पनीर चटपटा', price:290, category:'starters', diet:'veg', desc:'Tangy & spicy tandoori paneer starter', img:'img/paneer_tikka.jpg' },
+    { id:'sr6', name:'Paneer Pahadi Kabab', marathi:'पनीर पहाडी कबाब', price:320, category:'starters', diet:'veg', desc:'Mint & coriander marinated green paneer tikka', img:'img/paneer_pahadi.jpg' },
+    { id:'sr7', name:'Paneer Tikka', marathi:'पनीर टिक्का', price:300, category:'starters', diet:'veg', desc:'Classic smoky clay-oven grilled paneer cubes', img:'img/paneer_tikka.jpg' },
+    { id:'sr8', name:'Mushroom Tikka', marathi:'मशरुम टिक्का', price:350, category:'starters', diet:'veg', desc:'Spiced & char-grilled button mushrooms', img:'img/mushroom_tikka.jpg' },
+    { id:'sr9', name:'Paneer Seekh Kabab', marathi:'पनीर सिख कबाब', price:320, category:'starters', diet:'veg', desc:'Minced spiced paneer skewers roasted in tandoor', img:'img/seekh_kabab.jpg' },
+    { id:'sr10', name:'Paneer Matka Kabab', marathi:'पनीर मटका कबाब', price:390, category:'starters', diet:'veg', desc:'Signature smoky paneer kabab served in matka', img:'img/paneer_tikka.jpg' },
+    { id:'sr11', name:'Baby Corn Tikka', marathi:'बेबी कॉर्न टिक्का', price:300, category:'starters', diet:'veg', desc:'Marinated tender baby corn roasted in tandoor', img:'img/babycorn_tikka.jpg' },
+    { id:'sr12', name:'Paneer Platter', marathi:'पनीर प्लॅटर', price:750, category:'starters', diet:'veg', desc:'Assorted platter of signature tandoori paneer kababs', img:'img/paneer_platter.jpg' },
+    { id:'sr13', name:'Veg Platter', marathi:'व्हेज प्लॅटर', price:690, category:'starters', diet:'veg', desc:'Grand assorted platter of veg tandoori starters', img:'img/veg_platter.jpg' },
+    { id:'sr14', name:'Soyabean Roast', marathi:'सोयाबीन रोस्ट', price:180, category:'starters', diet:'veg', desc:'Crispy spicy pan-roasted soyabean chunks', img:'img/soyabean_roast.jpg' },
+    { id:'sr15', name:'Veg Manchurian', marathi:'व्हेज मन्चुरीयन', price:210, category:'starters', diet:'veg', desc:'Veg balls tossed in tangy Manchurian gravy', img:'img/veg_manchurian.jpg' },
+    { id:'sr16', name:'Veg Dry Manchurian', marathi:'व्हेज ड्राय मन्चुरीयन', price:200, category:'starters', diet:'veg', desc:'Crispy dry Manchurian appetizer', img:'img/veg_manchurian.jpg' },
+    { id:'sr17', name:'Paneer Chilli', marathi:'पनीर चिल्ली', price:280, category:'starters', diet:'veg', desc:'Paneer tossed with peppers, garlic & chilli sauce', img:'img/paneer_chilli.jpg' },
+    { id:'sr18', name:'Veg Crunchy', marathi:'व्हेज क्रंची', price:200, category:'starters', diet:'veg', desc:'Extra crispy spiced mixed vegetable starter', img:'img/veg_crispy.jpg' },
+    { id:'sr19', name:'Harbhara Kabab', marathi:'हराभरा कबाब', price:240, category:'starters', diet:'veg', desc:'Spinach & green peas pan-fried patties', img:'img/harbhara_kabab.jpg' },
+    { id:'sr20', name:'Veg Crispy', marathi:'व्हेज क्रिस्पी', price:250, category:'starters', diet:'veg', desc:'Crispy fried assorted veggies in spicy sauce', img:'img/veg_crispy.jpg' },
+    { id:'sr21', name:'Corn Crispy', marathi:'कॉर्न क्रिस्पी', price:220, category:'starters', diet:'veg', desc:'Golden fried sweet corn tossed in spices', img:'img/corn_crispy.jpg' },
+    { id:'sr22', name:'Soyabean Chilly', marathi:'सोयाबिन चिल्ली', price:200, category:'starters', diet:'veg', desc:'Chilli-garlic tossed protein-rich soya chunks', img:'img/soyabean_chilli.jpg' },
+    { id:'sr23', name:'Paneer Satay', marathi:'पनीर साटे', price:280, category:'starters', diet:'veg', desc:'Skewered paneer glazed in savory satay sauce', img:'img/paneer_chilli.jpg' },
+    { id:'sr24', name:'Paneer 65', marathi:'पनीर 65', price:290, category:'starters', diet:'veg', desc:'Spicy South-Indian style deep-fried paneer', img:'img/paneer_65.jpg' },
+    { id:'sr25', name:'Kothambir Wadi', marathi:'कोथंबीर वडी', price:180, category:'starters', diet:'veg', desc:'Traditional crispy Maharashtrian coriander fritters', img:'img/kothambir_wadi.jpg' },
+    { id:'sr26', name:'Shevga Fry', marathi:'शेवगा फ्राय', price:210, category:'starters', diet:'veg', desc:'Spicy pan-tossed drumstick fry', img:'img/shevga_fry.jpg' },
+    { id:'sr27', name:'Lasuni Fry', marathi:'लसुणी फ्राय', price:150, category:'starters', diet:'veg', desc:'Golden fried garlic cloves with chaat spices', img:'img/lasuni_fry.jpg' },
+    { id:'sr28', name:'Mix Pakoda', marathi:'मिक्स पकोडा', price:160, category:'starters', diet:'veg', desc:'Crispy assorted vegetable bhajiyas', img:'img/mix_pakoda.jpg' },
+    { id:'sr29', name:'Paneer Pakoda', marathi:'पनीर पकोडा', price:200, category:'starters', diet:'veg', desc:'Gram-flour batter coated fried paneer slices', img:'img/paneer_pakoda.jpg' },
+    { id:'sr30', name:'Cheese Pakoda', marathi:'चीज पकोडा', price:250, category:'starters', diet:'veg', desc:'Crispy golden fried cheese fritters', img:'img/cheese_pakoda.jpg' },
+    { id:'sr31', name:'Cheese Corn Ball', marathi:'चीज कॉर्न बॉल', price:250, category:'starters', diet:'veg', desc:'Melted cheese & sweet corn crispy bites', img:'img/cheese_corn_ball.jpg' },
+    { id:'sr32', name:'Bhindi Kurkure', marathi:'भिंडी कुरकुरे', price:160, category:'starters', diet:'veg', desc:'Crunchy spiced thin-sliced fried okra', img:'img/bhindi_kurkure.jpg' },
+    { id:'sr33', name:'Cheese Kurkure', marathi:'चीज कुरकुरे', price:290, category:'starters', diet:'veg', desc:'Extra crunchy cheese-filled sticks', img:'img/cheese_corn_ball.jpg' },
+    { id:'sr34', name:'Green Peas Fry', marathi:'ग्रीन पीस फ्राय', price:250, category:'starters', diet:'veg', desc:'Spiced pan-roasted green peas', img:'img/green_peas_fry.jpg' },
+    { id:'sr35', name:'Mushroom Chilli', marathi:'मशरूम चिली', price:300, category:'starters', diet:'veg', desc:'Stir-fried mushrooms in spicy chilli sauce', img:'img/mushroom_chilli.jpg' },
+    { id:'sr36', name:'Babycorn Chilli', marathi:'बेबीकॉर्न चिली', price:250, category:'starters', diet:'veg', desc:'Crispy baby corn tossed in Indo-Chinese sauce', img:'img/babycorn_chilli.jpg' },
+
+    // --- GAVRAN SPECIAL (KALA MASALA) ---
+    { id:'gv1_f', name:'Veg Handi (Full)', marathi:'व्हेज हंडी (फुल)', price:500, category:'gavran', diet:'veg', desc:'Authentic kala masala mixed veg handi (Full)', img:'img/veg_handi.jpg' },
+    { id:'gv1_h', name:'Veg Handi (Half)', marathi:'व्हेज हंडी (हाफ)', price:280, category:'gavran', diet:'veg', desc:'Authentic kala masala mixed veg handi (Half)', img:'img/veg_handi.jpg' },
+    { id:'gv1_p', name:'Veg Handi (Plate)', marathi:'व्हेज हंडी (प्लेट)', price:150, category:'gavran', diet:'veg', desc:'Authentic kala masala mixed veg handi (Plate)', img:'img/veg_handi.jpg' },
+    { id:'gv2_f', name:'Shevga Handi (Full)', marathi:'शेवगा हंडी (फुल)', price:500, category:'gavran', diet:'veg', desc:'Traditional drumstick kala masala handi (Full)', img:'img/shevga_handi.jpg' },
+    { id:'gv2_h', name:'Shevga Handi (Half)', marathi:'शेवगा हंडी (हाफ)', price:280, category:'gavran', diet:'veg', desc:'Traditional drumstick kala masala handi (Half)', img:'img/shevga_handi.jpg' },
+    { id:'gv2_p', name:'Shevga Handi (Plate)', marathi:'शेवगा हंडी (प्लेट)', price:150, category:'gavran', diet:'veg', desc:'Traditional drumstick kala masala handi (Plate)', img:'img/shevga_handi.jpg' },
+    { id:'gv3_f', name:'Umbar Handi (Full)', marathi:'उंबर हंडी (फुल)', price:550, category:'gavran', diet:'veg', desc:'Rustic kala masala umbar handi (Full)', img:'img/veg_handi.jpg' },
+    { id:'gv3_h', name:'Umbar Handi (Half)', marathi:'उंबर हंडी (हाफ)', price:300, category:'gavran', diet:'veg', desc:'Rustic kala masala umbar handi (Half)', img:'img/veg_handi.jpg' },
+    { id:'gv3_p', name:'Umbar Handi (Plate)', marathi:'उंबर हंडी (प्लेट)', price:160, category:'gavran', diet:'veg', desc:'Rustic kala masala umbar handi (Plate)', img:'img/veg_handi.jpg' },
+    { id:'gv4_f', name:'Paneer Handi Kala Masala (Full)', marathi:'पनीर हंडी काळा मसाला (फुल)', price:550, category:'gavran', diet:'veg', desc:'Paneer simmered in roasted kala masala (Full)', img:'img/paneer_handi.jpg' },
+    { id:'gv4_h', name:'Paneer Handi Kala Masala (Half)', marathi:'पनीर हंडी काळा मसाला (हाफ)', price:300, category:'gavran', diet:'veg', desc:'Paneer simmered in roasted kala masala (Half)', img:'img/paneer_handi.jpg' },
+    { id:'gv5_f', name:'Baigan Handi (Full)', marathi:'बैंगन हंडी (फुल)', price:390, category:'gavran', diet:'veg', desc:'Gavran brinjal handi in kala masala (Full)', img:'img/baigan_masala.jpg' },
+    { id:'gv5_h', name:'Baigan Handi (Half)', marathi:'बैंगन हंडी (हाफ)', price:250, category:'gavran', diet:'veg', desc:'Gavran brinjal handi in kala masala (Half)', img:'img/baigan_masala.jpg' },
+    { id:'gv6', name:'Baigan Masala', marathi:'बैंगन मसाला', price:200, category:'gavran', diet:'veg', desc:'Stuffed baby brinjals in spicy peanut-coconut gravy', img:'img/baigan_masala.jpg' },
+    { id:'gv7', name:'Baigan Bharta', marathi:'बैंगन भरता', price:220, category:'gavran', diet:'veg', desc:'Smoky roasted mashed eggplant bharta', img:'img/baigan_bharta.jpg' },
+    { id:'gv8', name:'Matki Masala', marathi:'मटकी मसाला', price:220, category:'gavran', diet:'veg', desc:'Sprouted moth beans in Maharashtrian masala', img:'img/matki_masala.jpg' },
+    { id:'gv9', name:'Jeera Aloo', marathi:'जिरा आलू', price:250, category:'gavran', diet:'veg', desc:'Potatoes tempered with roasted cumin seeds', img:'img/jeera_aloo.jpg' },
+    { id:'gv10', name:'Pitthla', marathi:'पिठ्ठलं', price:230, category:'gavran', diet:'veg', desc:'Authentic rustic Maharashtrian gram-flour curry', img:'img/pithla.jpg' },
+    { id:'gv11', name:'Methi Masala', marathi:'मेथी मसाला', price:200, category:'gavran', diet:'veg', desc:'Fresh fenugreek leaves in spicy gravy', img:'img/methi_masala.jpg' },
+    { id:'gv12', name:'Lasuni Methi', marathi:'लसुणी मेथी', price:210, category:'gavran', diet:'veg', desc:'Garlic-tempered fenugreek curry', img:'img/methi_masala.jpg' },
+    { id:'gv13', name:'Lasuni Palak', marathi:'लसुणी पालक', price:200, category:'gavran', diet:'veg', desc:'Fresh spinach tempered with roasted garlic', img:'img/palak_paneer.jpg' },
+    { id:'gv14', name:'Bhendi Masala', marathi:'भेंडी मसाला', price:190, category:'gavran', diet:'veg', desc:'Okra cooked in tangy onion-tomato masala', img:'img/bhindi_masala.jpg' },
+    { id:'gv15', name:'Gravy Plate', marathi:'ग्रेव्ही प्लेट', price:100, category:'gavran', diet:'veg', desc:'Extra bowl of spicy kala masala gravy', img:'img/gravy.jpg' },
+    { id:'gv16', name:'Shengadana Chatani', marathi:'शेंगदाणा चटणी', price:210, category:'gavran', diet:'veg', desc:'Authentic spicy peanut chutney side dish', img:'img/shengadana_chutney.jpg' },
+
+    // --- PANEER KHAJANA ---
+    { id:'pn1', name:'Paneer Stuff Masala', marathi:'पनीर स्टफ मसाला', price:310, category:'paneer', diet:'veg', desc:'Stuffed paneer slices in rich spiced gravy', img:'img/paneer_masala.jpg' },
+    { id:'pn2', name:'Paneer Butter Masala', marathi:'पनीर बटर मसाला', price:290, category:'paneer', diet:'veg', desc:'Velvety tomato-butter gravy with soft paneer', img:'img/paneer_butter_masala.jpg' },
+    { id:'pn3', name:'Paneer Tikka Masala', marathi:'पनीर टिक्का मसाला', price:300, category:'paneer', diet:'veg', desc:'Char-grilled paneer tikka in spiced masala', img:'img/paneer_tikka_masala.jpg' },
+    { id:'pn4', name:'Ra Ra Paneer', marathi:'रा रा पनीर', price:320, category:'paneer', diet:'veg', desc:'Paneer cubes & minced paneer in thick gravy', img:'img/paneer_masala.jpg' },
+    { id:'pn5', name:'Paneer Patiyala', marathi:'पनीर पटीयाला', price:350, category:'paneer', diet:'veg', desc:'Rich Punjabi-style stuffed paneer in creamy gravy', img:'img/paneer_butter_masala.jpg' },
+    { id:'pn6', name:'Paneer Kadhai', marathi:'पनीर कढाई', price:280, category:'paneer', diet:'veg', desc:'Paneer tossed with capsicum & kadhai spices', img:'img/paneer_kadhai.jpg' },
+    { id:'pn7', name:'Palak Paneer', marathi:'पालक पनीर', price:250, category:'paneer', diet:'veg', desc:'Cottage cheese simmered in smooth spinach gravy', img:'img/palak_paneer.jpg' },
+    { id:'pn8', name:'Paneer Rajwadi', marathi:'पनीर रजवाडी', price:320, category:'paneer', diet:'veg', desc:'Royal mildly sweet cashew & saffron paneer gravy', img:'img/paneer_butter_masala.jpg' },
+    { id:'pn9', name:'Paneer Masala', marathi:'पनीर मसाला', price:280, category:'paneer', diet:'veg', desc:'Classic onion-tomato spiced paneer curry', img:'img/paneer_masala.jpg' },
+    { id:'pn10', name:'Paneer Pasanda', marathi:'पनीर पसंदा', price:350, category:'paneer', diet:'veg', desc:'Stuffed paneer sandwiches in creamy royal gravy', img:'img/paneer_masala.jpg' },
+    { id:'pn11', name:'Paneer Kofta', marathi:'पनीर कोफ्ता', price:320, category:'paneer', diet:'veg', desc:'Soft paneer dumplings in aromatic gravy', img:'img/malai_kofta.jpg' },
+    { id:'pn12', name:'Paneer Tawa', marathi:'पनीर तवा', price:310, category:'paneer', diet:'veg', desc:'Pan-seared spicy paneer with veggies on tawa', img:'img/paneer_kadhai.jpg' },
+    { id:'pn13', name:'Paneer Malai Kofta', marathi:'पनीर मलाई कोफ्ता', price:340, category:'paneer', diet:'veg', desc:'Creamy paneer koftas in rich velvety sauce', img:'img/malai_kofta.jpg' },
+    { id:'pn14', name:'Paneer Angara Masala', marathi:'पनीर अंगारा मसाला', price:350, category:'paneer', diet:'veg', desc:'Smoky charcoal-infused spicy paneer curry', img:'img/paneer_tikka_masala.jpg' },
+    { id:'pn15', name:'Paneer Mumtaj', marathi:'पनीर मुमताज', price:320, category:'paneer', diet:'veg', desc:'Rich chef special royal paneer preparation', img:'img/paneer_butter_masala.jpg' },
+    { id:'pn16', name:'Paneer Nawabi Kofta', marathi:'पनीर नवाबी कोफ्ता', price:340, category:'paneer', diet:'veg', desc:'Royal dry-fruit stuffed paneer koftas', img:'img/malai_kofta.jpg' },
+    { id:'pn17', name:'Paneer Bhurji', marathi:'पनीर भुर्जी', price:250, category:'paneer', diet:'veg', desc:'Spiced scrambled cottage cheese with onions', img:'img/paneer_bhurji.jpg' },
+
+    // --- VEG BAHAR & SWEET MAIN COURSE ---
+    { id:'vb1', name:'Veg Garden', marathi:'व्हेज गार्डन', price:280, category:'vegbahar', diet:'veg', desc:'Fresh garden vegetables in chef special gravy', img:'img/mix_veg.jpg' },
+    { id:'vb2', name:'Veg Khajana', marathi:'व्हेज खजाना', price:290, category:'vegbahar', diet:'veg', desc:'Rich assorted veggies in creamy aromatic masala', img:'img/mix_veg.jpg' },
+    { id:'vb3', name:'Green Peas Masala', marathi:'ग्रीन पीस मसाला', price:210, category:'vegbahar', diet:'veg', desc:'Tender green peas in flavorful Indian gravy', img:'img/green_peas_masala.jpg' },
+    { id:'vb4', name:'Veg Kolhapuri', marathi:'व्हेज कोल्हापुरी', price:270, category:'vegbahar', diet:'veg', desc:'Fiery Kolhapuri-style spicy mixed veg curry', img:'img/veg_kolhapuri.jpg' },
+    { id:'vb5', name:'Sham Savera', marathi:'शाम सवेरा', price:310, category:'vegbahar', diet:'veg', desc:'Spinach-paneer koftas in rich tomato gravy', img:'img/malai_kofta.jpg' },
+    { id:'vb6', name:'Veg Chilli Milli', marathi:'व्हेज चिली मिली', price:350, category:'vegbahar', diet:'veg', desc:'Spicy & tangy mixed veg delicacy', img:'img/veg_kolhapuri.jpg' },
+    { id:'vb7', name:'Kaju Masala', marathi:'काजु मसाला', price:280, category:'vegbahar', diet:'veg', desc:'Roasted cashews simmered in spiced masala', img:'img/kaju_masala.jpg' },
+    { id:'vb8', name:'Mix Veg', marathi:'मिक्स व्हेज', price:250, category:'vegbahar', diet:'veg', desc:'Seasonal vegetables cooked in classic gravy', img:'img/mix_veg.jpg' },
+    { id:'vb9', name:'Veg Kasturi', marathi:'व्हेज कस्तुरी', price:280, category:'vegbahar', diet:'veg', desc:'Kasuri methi flavored rich veg curry', img:'img/mix_veg.jpg' },
+    { id:'vb10', name:'Shev Bhaji', marathi:'शेव भाजी', price:180, category:'vegbahar', diet:'veg', desc:'Spicy Khandeshi gravy topped with crisp sev', img:'img/shev_bhaji.jpg' },
+    { id:'vb11', name:'Veg Bhoona', marathi:'व्हेज भूना', price:270, category:'vegbahar', diet:'veg', desc:'Slow-roasted thick spiced mixed veg', img:'img/veg_kolhapuri.jpg' },
+    { id:'vb12', name:'Veg Maratha', marathi:'व्हेज मराठा', price:300, category:'vegbahar', diet:'veg', desc:'Crispy veg koftas in fiery Maharashtrian gravy', img:'img/veg_maratha.jpg' },
+    { id:'vb13', name:'Veg Tijori', marathi:'व्हेज तिजोरी', price:290, category:'vegbahar', diet:'veg', desc:'Chef signature rich mixed veg special', img:'img/mix_veg.jpg' },
+    { id:'vb14', name:'Veg Angara', marathi:'व्हेज अंगारा', price:290, category:'vegbahar', diet:'veg', desc:'Smoky spicy charcoal-flavored veg curry', img:'img/veg_kolhapuri.jpg' },
+    { id:'vb15', name:'Veg Kofta', marathi:'व्हेज कोफ्ता', price:270, category:'vegbahar', diet:'veg', desc:'Golden veg dumplings in spiced gravy', img:'img/malai_kofta.jpg' },
+    { id:'vb16', name:'Veg Dilruba', marathi:'व्हेज दिलरुबा', price:300, category:'vegbahar', diet:'veg', desc:'Rich creamy royal mixed veg dish', img:'img/mix_veg.jpg' },
+    { id:'vb17', name:'Veg Chatpata', marathi:'व्हेज चटपटा', price:280, category:'vegbahar', diet:'veg', desc:'Tangy & zesty mixed vegetable masala', img:'img/mix_veg.jpg' },
+    { id:'vb18', name:'Veg Chingari', marathi:'व्हेज चिंगारी', price:290, category:'vegbahar', diet:'veg', desc:'Extra spicy sizzling mixed veg curry', img:'img/veg_kolhapuri.jpg' },
+    { id:'vb19', name:'Veg Tawa', marathi:'व्हेज तवा', price:290, category:'vegbahar', diet:'veg', desc:'Tawa-tossed seasonal vegetables in spicy gravy', img:'img/mix_veg.jpg' },
+    { id:'vb20', name:'Veg Kadai', marathi:'व्हेज कढाई', price:270, category:'vegbahar', diet:'veg', desc:'Stir-fried veggies with freshly ground kadhai spices', img:'img/mix_veg.jpg' },
+    { id:'vb21', name:'Veg Kheema', marathi:'व्हेज खिमा', price:300, category:'vegbahar', diet:'veg', desc:'Minced spiced vegetables & soya kheema', img:'img/mix_veg.jpg' },
+    { id:'vb22', name:'Dum Aloo Punjabi', marathi:'दम आलू पंजाबी', price:280, category:'vegbahar', diet:'veg', desc:'Baby potatoes slow-cooked in Punjabi gravy', img:'img/dum_aloo.jpg' },
+    { id:'vb23', name:'Cheese Anguri', marathi:'चीज अंगुरी', price:340, category:'vegbahar', diet:'veg', desc:'Cheese balls in rich creamy royal gravy', img:'img/malai_kofta.jpg' },
+    { id:'vb24', name:'Cheese Begambahar', marathi:'चीज बेगमबहार', price:350, category:'vegbahar', diet:'veg', desc:'Exotic cheesy vegetable royal curry', img:'img/paneer_butter_masala.jpg' },
+    { id:'vb25', name:'Kaju Curry (Sweet)', marathi:'काजु करी', price:270, category:'vegbahar', diet:'veg', desc:'Cashews simmered in creamy mildly sweet gravy', img:'img/kaju_curry.jpg' },
+    { id:'vb26', name:'Veg Jaipuri (Sweet)', marathi:'व्हेज जयपुरी', price:250, category:'vegbahar', diet:'veg', desc:'Mildly sweet Rajasthani-style mixed veg', img:'img/mix_veg.jpg' },
+    { id:'vb27', name:'Malai Kofta (Sweet)', marathi:'मलाई कोप्ता', price:300, category:'vegbahar', diet:'veg', desc:'Velvety dumplings in sweet creamy cashew gravy', img:'img/malai_kofta.jpg' },
+    { id:'vb28', name:'Navratan Korma (Sweet)', marathi:'नवरतन कोरमा', price:320, category:'vegbahar', diet:'veg', desc:'Rich creamy gravy with 9 veggies, fruits & nuts', img:'img/navratan_korma.jpg' },
+
+    // --- ROTI & PARATHA ---
+    { id:'rt1', name:'Plain Roti', marathi:'प्लेन रोटी', price:20, category:'roti', diet:'veg', desc:'Classic tandoor-baked roti', img:'img/tandoor_roti.jpg' },
+    { id:'rt2', name:'Wheat Roti (Plain)', marathi:'गव्हाची रोटी प्लेन', price:30, category:'roti', diet:'veg', desc:'Whole-wheat tandoori roti', img:'img/tandoor_roti.jpg' },
+    { id:'rt3', name:'Maida Butter Roti', marathi:'मैदा बटर रोटी', price:30, category:'roti', diet:'veg', desc:'Soft maida roti brushed with butter', img:'img/butter_roti.jpg' },
+    { id:'rt4', name:'Wheat Butter Roti', marathi:'गव्हाची बटर रोटी', price:40, category:'roti', diet:'veg', desc:'Whole-wheat roti glazed with butter', img:'img/butter_roti.jpg' },
+    { id:'rt5_j', name:'Jowar Bhakari', marathi:'ज्वारी भाकरी', price:30, category:'roti', diet:'veg', desc:'Traditional Maharashtrian jowar flatbread', img:'img/bajri_bhakari.jpg' },
+    { id:'rt5_b', name:'Bajra Bhakari', marathi:'बाजरी भाकरी', price:40, category:'roti', diet:'veg', desc:'Rustic pearl millet bhakri', img:'img/bajri_bhakari.jpg' },
+    { id:'rt6', name:'Chapati', marathi:'चपाती', price:20, category:'roti', diet:'veg', desc:'Soft homestyle wheat chapati', img:'img/chapati.jpg' },
+    { id:'rt7', name:'Butter Chapati', marathi:'बटर चपाती', price:30, category:'roti', diet:'veg', desc:'Wheat chapati served with butter', img:'img/chapati.jpg' },
+    { id:'rt8', name:'Plain Naan', marathi:'प्लेन नान', price:60, category:'roti', diet:'veg', desc:'Soft clay-oven baked naan', img:'img/tandoor_naan.jpg' },
+    { id:'rt9', name:'Butter Naan', marathi:'बटर नान', price:80, category:'roti', diet:'veg', desc:'Classic naan glazed with butter', img:'img/butter_naan.jpg' },
+    { id:'rt10', name:'Garlic Naan', marathi:'गार्लिक नान', price:100, category:'roti', diet:'veg', desc:'Naan topped with roasted garlic & coriander', img:'img/garlic_naan.jpg' },
+    { id:'rt11', name:'Cheese Garlic Naan', marathi:'चीज गार्लिक नान', price:110, category:'roti', diet:'veg', desc:'Garlic naan stuffed with melted cheese', img:'img/garlic_naan.jpg' },
+    { id:'rt12', name:'Cheese Naan', marathi:'चीज नान', price:80, category:'roti', diet:'veg', desc:'Soft naan stuffed with cheese', img:'img/butter_naan.jpg' },
+    { id:'rt13', name:'Cheese Butter Naan', marathi:'चीज बटर नान', price:90, category:'roti', diet:'veg', desc:'Cheese-stuffed naan brushed with butter', img:'img/butter_naan.jpg' },
+    { id:'rt14', name:'Cheese Garlic Butter Naan', marathi:'चीज गार्लिक बटर नान', price:120, category:'roti', diet:'veg', desc:'Ultimate cheese, garlic & butter naan', img:'img/garlic_naan.jpg' },
+    { id:'rt15', name:'Garlic Butter Naan', marathi:'गार्लिक बटर नान', price:100, category:'roti', diet:'veg', desc:'Garlic naan glazed with rich butter', img:'img/garlic_naan.jpg' },
+    { id:'rt16', name:'Kulcha', marathi:'कुलचा', price:80, category:'roti', diet:'veg', desc:'Soft leavened tandoori kulcha', img:'img/kulcha.jpg' },
+    { id:'rt17', name:'Butter Kulcha', marathi:'बटर कुलचा', price:100, category:'roti', diet:'veg', desc:'Tandoori kulcha brushed with butter', img:'img/kulcha.jpg' },
+    { id:'rt18', name:'Lachha Paratha', marathi:'लच्छा पराठा', price:100, category:'roti', diet:'veg', desc:'Flaky multi-layered tandoori paratha', img:'img/lachha_paratha.jpg' },
+    { id:'rt19', name:'Butter Lachha Paratha', marathi:'बटर लच्छा पराठा', price:120, category:'roti', diet:'veg', desc:'Layered paratha finished with butter', img:'img/lachha_paratha.jpg' },
+    { id:'rt20', name:'Thecha Paratha', marathi:'ठेचा पराठा', price:150, category:'roti', diet:'veg', desc:'Spicy green chilli-garlic thecha stuffed paratha', img:'img/aloo_paratha.jpg' },
+    { id:'rt21', name:'Aloo Paratha', marathi:'आलू पराठा', price:120, category:'roti', diet:'veg', desc:'Spiced mashed potato stuffed paratha', img:'img/aloo_paratha.jpg' },
+    { id:'rt22', name:'Paneer Paratha', marathi:'पनीर पराठा', price:150, category:'roti', diet:'veg', desc:'Spiced cottage cheese stuffed paratha', img:'img/aloo_paratha.jpg' },
+    { id:'rt23', name:'Mix Veg Paratha', marathi:'मिक्स व्हेज पराठा', price:120, category:'roti', diet:'veg', desc:'Stuffed paratha with seasoned mixed veggies', img:'img/aloo_paratha.jpg' },
+
+    // --- RICE, BIRYANI, CHINESE & DAL ---
+    { id:'rc1_h', name:'Steam Rice (Half)', marathi:'स्टिम राईस (हाफ)', price:80, category:'rice', diet:'veg', desc:'Plain steamed basmati rice (Half)', img:'img/steam_rice.jpg' },
+    { id:'rc1_f', name:'Steam Rice (Full)', marathi:'स्टिम राईस (फुल)', price:120, category:'rice', diet:'veg', desc:'Plain steamed basmati rice (Full)', img:'img/steam_rice.jpg' },
+    { id:'rc2_h', name:'Jeera Rice (Half)', marathi:'जीरा राईस (हाफ)', price:90, category:'rice', diet:'veg', desc:'Cumin-tempered basmati rice (Half)', img:'img/jeera_rice.jpg' },
+    { id:'rc2_f', name:'Jeera Rice (Full)', marathi:'जीरा राईस (फुल)', price:140, category:'rice', diet:'veg', desc:'Cumin-tempered basmati rice (Full)', img:'img/jeera_rice.jpg' },
+    { id:'rc3', name:'Dal Khichdi', marathi:'दाल खिचडी', price:210, category:'rice', diet:'veg', desc:'Ghee-tempered lentils & rice comfort khichdi', img:'img/dal_khichdi.jpg' },
+    { id:'rc4', name:'Veg Pulao', marathi:'व्हेज पुलाव', price:180, category:'rice', diet:'veg', desc:'Aromatic basmati pulao with seasonal veggies', img:'img/veg_pulao.jpg' },
+    { id:'rc5', name:'Cheese Pulao', marathi:'चीज पुलाव', price:210, category:'rice', diet:'veg', desc:'Rich veg pulao topped with melted cheese', img:'img/veg_pulao.jpg' },
+    { id:'rc6', name:'Kashmiri Pulao', marathi:'कश्मिरी पुलाव', price:250, category:'rice', diet:'veg', desc:'Mildly sweet pulao with fruits & dry fruits', img:'img/veg_pulao.jpg' },
+    { id:'rc7', name:'Curd Rice', marathi:'कर्ड (दही) राईस', price:220, category:'rice', diet:'veg', desc:'Cool tempered curd & rice specialty', img:'img/curd_rice.jpg' },
+    { id:'rc8', name:'Veg Biryani', marathi:'व्हेज बिर्याणी', price:230, category:'rice', diet:'veg', desc:'Fragrant spiced vegetable dum biryani', img:'img/veg_biryani.jpg' },
+    { id:'rc9', name:'Hyderabadi Biryani', marathi:'हैद्राबादी बिर्याणी', price:250, category:'rice', diet:'veg', desc:'Aromatic Hyderabadi-style spicy veg biryani', img:'img/veg_biryani.jpg' },
+    { id:'rc10', name:'Dum Biryani', marathi:'दम बिर्याणी', price:260, category:'rice', diet:'veg', desc:'Slow-cooked aromatic sealed dum biryani', img:'img/veg_biryani.jpg' },
+    { id:'rc11', name:'Matka Biryani', marathi:'मटका बिर्याणी', price:320, category:'rice', diet:'veg', desc:'Signature dum biryani served in clay matka', img:'img/matka_biryani.jpg' },
+    { id:'rc12', name:'Masala Rice', marathi:'मसाला राईस', price:160, category:'rice', diet:'veg', desc:'Maharashtrian spiced masala bhat', img:'img/masala_rice.jpg' },
+    { id:'rc13', name:'Veg Fried Rice', marathi:'व्हेज फ्राईड राईस', price:210, category:'rice', diet:'veg', desc:'Wok-tossed rice with crunchy veggies & soy', img:'img/fried_rice.jpg' },
+    { id:'rc14', name:'Schezwan Fried Rice', marathi:'शेजवान फ्राईड राईस', price:230, category:'rice', diet:'veg', desc:'Spicy Schezwan sauce tossed fried rice', img:'img/schezwan_rice.jpg' },
+    { id:'rc15', name:'Hakka Noodle', marathi:'हक्का नूडल्स', price:210, category:'rice', diet:'veg', desc:'Classic stir-fried veg Hakka noodles', img:'img/hakka_noodles.jpg' },
+    { id:'rc16', name:'Schezwan Noodle', marathi:'शेजवान नूडल्स', price:220, category:'rice', diet:'veg', desc:'Fiery Schezwan tossed veg noodles', img:'img/hakka_noodles.jpg' },
+    { id:'rc17', name:'Triple Rice', marathi:'ट्रिपल राईस', price:290, category:'rice', diet:'veg', desc:'Combo of fried rice, noodles & spicy gravy', img:'img/triple_rice.jpg' },
+    { id:'rc18', name:'Triple Noodle', marathi:'ट्रिपल नूडल्स', price:290, category:'rice', diet:'veg', desc:'Combo of noodles, rice & Manchurian gravy', img:'img/triple_rice.jpg' },
+    { id:'dl1', name:'Dal Fry', marathi:'दाल फ्राय', price:130, category:'rice', diet:'veg', desc:'Classic tempered yellow toor dal', img:'img/dal_fry.jpg' },
+    { id:'dl2', name:'Dal Tadka', marathi:'दाल तडका', price:160, category:'rice', diet:'veg', desc:'Lentils topped with sizzling ghee & garlic tadka', img:'img/dal_tadka.jpg' },
+    { id:'dl3', name:'Dal Palak', marathi:'दाल पालक', price:180, category:'rice', diet:'veg', desc:'Wholesome yellow dal cooked with spinach', img:'img/dal_fry.jpg' },
+    { id:'dl4', name:'Dal Lasuni', marathi:'दाल लसुनी', price:180, category:'rice', diet:'veg', desc:'Extra garlicky tempered yellow lentils', img:'img/dal_tadka.jpg' },
+    { id:'dl5', name:'Dal Kolhapuri', marathi:'दाल कोल्हापुरी', price:200, category:'rice', diet:'veg', desc:'Spicy Kolhapuri masala tempered dal', img:'img/dal_kolhapuri.jpg' },
+
+    // --- RAITA, SALAD, MASTANI, COOLERS, ICE CREAM & DESSERT ---
+    { id:'ds1', name:'Pineapple Raita', marathi:'पायनॅपल रायता', price:150, category:'dessert', diet:'veg', desc:'Cool sweet curd blended with pineapple chunks', img:'img/raita.jpg' },
+    { id:'ds2', name:'Veg Raita', marathi:'व्हेज रायता', price:110, category:'dessert', diet:'veg', desc:'Refreshing yogurt with chopped cucumber & onion', img:'img/raita.jpg' },
+    { id:'ds3', name:'Green Salad', marathi:'ग्रीन सलाड', price:120, category:'dessert', diet:'veg', desc:'Fresh sliced cucumber, tomato, carrot & onion', img:'img/green_salad.jpg' },
+    { id:'ds4_h', name:'Mango Mastani (Half)', marathi:'मँगो मस्तानी (हाफ)', price:150, category:'dessert', diet:'veg', desc:'Thick mango milkshake topped with ice cream (Half)', img:'img/mango_mastani.jpg' },
+    { id:'ds4_f', name:'Mango Mastani (Full)', marathi:'मँगो मस्तानी (फुल)', price:200, category:'dessert', diet:'veg', desc:'Thick mango milkshake topped with ice cream (Full)', img:'img/mango_mastani.jpg' },
+    { id:'ds5_h', name:'Kesar-Pista Mastani (Half)', marathi:'केसर - पिस्ता मस्तानी (हाफ)', price:150, category:'dessert', diet:'veg', desc:'Rich saffron-pistachio mastani (Half)', img:'img/kesar_mastani.jpg' },
+    { id:'ds5_f', name:'Kesar-Pista Mastani (Full)', marathi:'केसर - पिस्ता मस्तानी (फुल)', price:200, category:'dessert', diet:'veg', desc:'Rich saffron-pistachio mastani (Full)', img:'img/kesar_mastani.jpg' },
+    { id:'ds6_h', name:'Dry Fruit Mastani (Half)', marathi:'ड्राय फ्रूट मस्तानी (हाफ)', price:150, category:'dessert', diet:'veg', desc:'Loaded dry fruit milkshake with ice cream (Half)', img:'img/dryfruit_mastani.jpg' },
+    { id:'ds6_f', name:'Dry Fruit Mastani (Full)', marathi:'ड्राय फ्रूट मस्तानी (फुल)', price:200, category:'dessert', diet:'veg', desc:'Loaded dry fruit milkshake with ice cream (Full)', img:'img/dryfruit_mastani.jpg' },
+    { id:'ds7_h', name:'Sitafal Mastani (Half)', marathi:'सिताफळ मस्तानी (हाफ)', price:150, category:'dessert', diet:'veg', desc:'Creamy custard apple mastani (Half)', img:'img/mango_mastani.jpg' },
+    { id:'ds7_f', name:'Sitafal Mastani (Full)', marathi:'सिताफळ मस्तानी (फुल)', price:200, category:'dessert', diet:'veg', desc:'Creamy custard apple mastani (Full)', img:'img/mango_mastani.jpg' },
+    { id:'ds8_h', name:'Black Current Mastani (Half)', marathi:'ब्लॅक करंट मस्तानी (हाफ)', price:150, category:'dessert', diet:'veg', desc:'Tangy black currant mastani (Half)', img:'img/blackcurrant_mastani.jpg' },
+    { id:'ds8_f', name:'Black Current Mastani (Full)', marathi:'ब्लॅक करंट मस्तानी (फुल)', price:200, category:'dessert', diet:'veg', desc:'Tangy black currant mastani (Full)', img:'img/blackcurrant_mastani.jpg' },
+    { id:'ds9', name:'Chaas', marathi:'ताक', price:50, category:'dessert', diet:'veg', desc:'Cool refreshing buttermilk', img:'img/chaas.jpg' },
+    { id:'ds10', name:'Plain Lassi', marathi:'प्लेन लस्सी', price:50, category:'dessert', diet:'veg', desc:'Thick chilled sweet yogurt lassi', img:'img/lassi.jpg' },
+    { id:'ds11', name:'Buttermilk', marathi:'ताक', price:40, category:'dessert', diet:'veg', desc:'Classic light buttermilk', img:'img/chaas.jpg' },
+    { id:'ds12', name:'Masala Buttermilk', marathi:'मसाला ताक', price:50, category:'dessert', diet:'veg', desc:'Spiced cumin & mint buttermilk', img:'img/chaas.jpg' },
+    { id:'ds13', name:'Vanilla Ice Cream', marathi:'व्हॅनिला आईस्क्रीम', price:70, category:'dessert', diet:'veg', desc:'Classic creamy vanilla scoop', img:'img/ice_cream.jpg' },
+    { id:'ds14', name:'Pista Ice Cream', marathi:'पिस्ता आईस्क्रीम', price:70, category:'dessert', diet:'veg', desc:'Nutty pistachio flavored ice cream', img:'img/ice_cream.jpg' },
+    { id:'ds15', name:'Butter Scotch Ice Cream', marathi:'बटर स्कॉच आईस्क्रीम', price:70, category:'dessert', diet:'veg', desc:'Crunchy caramel butterscotch scoop', img:'img/ice_cream.jpg' },
+    { id:'ds16', name:'Mango Ice Cream', marathi:'मँगो आईस्क्रीम', price:70, category:'dessert', diet:'veg', desc:'Rich Alphonso mango ice cream', img:'img/ice_cream.jpg' },
+    { id:'ds17', name:'Strawberry Ice Cream', marathi:'स्ट्रॉबेरी आईस्क्रीम', price:70, category:'dessert', diet:'veg', desc:'Sweet fruity strawberry scoop', img:'img/ice_cream.jpg' },
+    { id:'ds18', name:'Chocolate Ice Cream', marathi:'चॉकलेट आईस्क्रीम', price:70, category:'dessert', diet:'veg', desc:'Rich decadent chocolate scoop', img:'img/ice_cream.jpg' },
+    { id:'ds19', name:'Keshar Pista Ice Cream', marathi:'केशर पिस्ता आईस्क्रीम', price:80, category:'dessert', diet:'veg', desc:'Saffron & pistachio royal ice cream', img:'img/ice_cream.jpg' },
+    { id:'ds20', name:'American Dry Fruit Ice Cream', marathi:'अमेरिकन ड्रायफ्रूट आईस्क्रीम', price:80, category:'dessert', diet:'veg', desc:'Loaded with nuts & dry fruit crunch', img:'img/ice_cream.jpg' },
+    { id:'ds21', name:'Kala Sona (2 Pcs.)', marathi:'काला सोना (2 नग)', price:50, category:'dessert', diet:'veg', desc:'Warm dark gulab jamun (2 pieces)', img:'img/kala_sona.jpg' },
+    { id:'ds22', name:'Kala Sona with Ice Cream', marathi:'काला सोना विथ आईस्क्रीम', price:120, category:'dessert', diet:'veg', desc:'Hot kala sona served with vanilla ice cream', img:'img/kala_sona.jpg' },
+    { id:'ds23', name:'Gajar Halwa', marathi:'गाजर हलवा', price:140, category:'dessert', diet:'veg', desc:'Warm traditional carrot halwa topped with nuts', img:'img/gajar_halwa.jpg' }
+  ];
+
+  const categoryLabels = {
+    breakfast:'Breakfast & Misal',
+    south:'South Express',
+    papad:'Papad & Soup',
+    starters:'Starters',
+    gavran:'Gavran Special',
+    paneer:'Paneer Khajana',
+    vegbahar:'Veg Bahar',
+    roti:'Roti & Paratha',
+    rice:'Rice & Biryani',
+    dessert:'Mastani & Dessert'
+  };
+
+  /* ============ STATE ============ */
+  let cart = {};
+  try { cart = JSON.parse(localStorage.getItem('ashaVegTreatCart')) || {}; } catch(e){ cart = {}; }
+  let activeCategory = 'all';
+  let searchQuery = '';
+  let orderType = 'takeaway';
+
+  /* ============ DOM ============ */
+  const $ = id => document.getElementById(id);
+  const menuGrid = $('menuGrid');
+  const searchInput = $('searchInput');
+  const searchBtn = $('searchBtn');
+  const categoryContainer = $('categoryContainer');
+  const cartCountEl = $('cartCount');
+  const cartItemsEl = $('cartItems');
+  const cartTotalEl = $('cartTotal');
+  const stickyCart = $('stickyCart');
+  const cartPanel = $('cartPanel');
+  const cartOverlay = $('cartOverlay');
+  const closeCartBtn = $('closeCart');
+  const deliveryToggle = $('deliveryToggle');
+  const whatsappBtn = $('whatsappBtn');
+  const customerName = $('customerName');
+  const customerPhone = $('customerPhone');
+  const customerAddress = $('customerAddress');
+  const tableNumber = $('tableNumber');
+  const takeawayFields = $('takeawayFields');
+  const deliveryFields = $('deliveryFields');
+  const heroOrderBtn = $('heroOrderBtn');
+  const heroMenuBtn = $('heroMenuBtn');
+  const toastEl = $('toast');
+
+  /* ============ HELPERS ============ */
+  const formatPrice = p => '₹' + p;
+  const getItemById = id => menuItems.find(i => i.id === id);
+  const escapeHtml = str => String(str).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+
+  let toastTimer;
+  function showToast(msg, icon){
+    toastEl.innerHTML = (icon ? '<i class="fas '+icon+'"></i>' : '') + '<span>' + escapeHtml(msg) + '</span>';
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2200);
+  }
+
+  /* ============ RENDER MENU ============ */
+  function renderMenu(){
+    let filtered = menuItems.slice();
+    if (activeCategory !== 'all') filtered = filtered.filter(i => i.category === activeCategory);
+    const q = searchQuery.trim().toLowerCase();
+    if (q){
+      filtered = filtered.filter(i =>
+        i.name.toLowerCase().includes(q) ||
+        (i.marathi && i.marathi.includes(searchQuery.trim())) ||
+        i.desc.toLowerCase().includes(q)
+      );
+    }
+
+    if (filtered.length === 0){
+      menuGrid.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:3rem 1rem;color:#8B9AAB;"><i class="fas fa-search" style="font-size:3rem;color:var(--saffron);opacity:.4;display:block;margin-bottom:1rem;"></i><p style="font-size:1.1rem;">No dishes found. Try another search.</p></div>';
+      return;
+    }
+
+    menuGrid.innerHTML = filtered.map(item => {
+      const qty = cart[item.id] || 0;
+      const catLabel = categoryLabels[item.category] || item.category;
+      return `
+        <article class="menu-card" data-id="${item.id}">
+          <div class="card-img-wrapper">
+            <span class="cat-tag"><span class="diet-dot veg"></span> ${escapeHtml(catLabel)}</span>
+            <span class="price-badge">${formatPrice(item.price)}</span>
+            <img class="card-img" src="${item.img}" alt="${escapeHtml(item.name)}" loading="lazy">
+          </div>
+          <div class="card-content">
+            <div class="card-title-row">
+              <h3 class="card-title">${escapeHtml(item.name)}<small>${escapeHtml(item.marathi || '')}</small></h3>
+            </div>
+            <p class="card-desc">${escapeHtml(item.desc)}</p>
+            <div class="card-footer">
+              <div class="qty-control" aria-label="Quantity">
+                <button class="qty-btn" data-action="decrease" data-id="${item.id}" aria-label="Decrease">−</button>
+                <span class="qty-value" id="qty-${item.id}">${qty}</span>
+                <button class="qty-btn" data-action="increase" data-id="${item.id}" aria-label="Increase">+</button>
+              </div>
+              <button class="add-btn" data-action="add" data-id="${item.id}">
+                <i class="fas fa-plus"></i> Add
+              </button>
+            </div>
+          </div>
+        </article>`;
+    }).join('');
+  }
+
+  /* ============ UPDATE CART UI ============ */
+  function updateCartUI(){
+    const totalItems = Object.values(cart).reduce((s, q) => s + q, 0);
+    cartCountEl.textContent = totalItems;
+
+    const cartIds = Object.keys(cart).filter(id => cart[id] > 0);
+
+    if (cartIds.length === 0){
+      cartItemsEl.innerHTML = '<div class="empty-cart"><i class="fas fa-shopping-basket"></i><span>Your cart is empty</span><span style="font-size:.8rem;color:#aaa;">Add some delicious dishes!</span></div>';
+    } else {
+      cartItemsEl.innerHTML = cartIds.map(id => {
+        const item = getItemById(id);
+        if (!item) return '';
+        const qty = cart[id];
+        return `
+          <div class="cart-item">
+            <img class="cart-item-img" src="${item.img}" alt="${escapeHtml(item.name)}" loading="lazy">
+            <div class="cart-item-info">
+              <span class="cart-item-title">${escapeHtml(item.name)}</span>
+              <span class="cart-item-marathi">${escapeHtml(item.marathi || '')}</span>
+              <span class="cart-item-price">${formatPrice(item.price)} × ${qty} = ${formatPrice(item.price * qty)}</span>
+            </div>
+            <div class="cart-item-qty">
+              <button data-action="decrease" data-id="${id}" aria-label="Decrease">−</button>
+              <span>${qty}</span>
+              <button data-action="increase" data-id="${id}" aria-label="Increase">+</button>
+            </div>
+          </div>`;
+      }).join('');
+    }
+
+    const total = cartIds.reduce((s, id) => {
+      const item = getItemById(id);
+      return s + (item ? item.price * cart[id] : 0);
+    }, 0);
+    cartTotalEl.textContent = formatPrice(total);
+
+    menuItems.forEach(item => {
+      const el = document.getElementById('qty-' + item.id);
+      if (el) el.textContent = cart[item.id] || 0;
+    });
+
+    try { localStorage.setItem('ashaVegTreatCart', JSON.stringify(cart)); } catch(e){}
+  }
+
+  /* ============ CART ACTIONS ============ */
+  function addItem(id){
+    cart[id] = (cart[id] || 0) + 1;
+    updateCartUI();
+  }
+  function decreaseItem(id){
+    if (cart[id] && cart[id] > 0){
+      cart[id]--;
+      if (cart[id] === 0) delete cart[id];
+    }
+    updateCartUI();
+  }
+
+  /* ============ EVENT DELEGATION ============ */
+  menuGrid.addEventListener('click', e => {
+    const btn = e.target.closest('button[data-action]');
+    if (!btn) return;
+    const { action, id } = btn.dataset;
+    if (action === 'add' || action === 'increase'){
+      addItem(id);
+      const item = getItemById(id);
+      if (item) showToast(item.name + ' added', 'fa-check');
+    } else if (action === 'decrease'){
+      decreaseItem(id);
+    }
+  });
+
+  cartItemsEl.addEventListener('click', e => {
+    const btn = e.target.closest('button[data-action]');
+    if (!btn) return;
+    const { action, id } = btn.dataset;
+    if (action === 'increase') addItem(id);
+    else if (action === 'decrease') decreaseItem(id);
+  });
+
+  /* ============ CATEGORY FILTER ============ */
+  categoryContainer.addEventListener('click', e => {
+    const btn = e.target.closest('.cat-btn');
+    if (!btn) return;
+    document.querySelectorAll('.cat-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    activeCategory = btn.dataset.category;
+    renderMenu();
+  });
+
+  /* ============ SEARCH ============ */
+  function performSearch(){
+    searchQuery = searchInput.value;
+    renderMenu();
+  }
+  searchBtn.addEventListener('click', performSearch);
+  searchInput.addEventListener('input', performSearch);
+
+  /* ============ CART PANEL OPEN/CLOSE ============ */
+  let lastFocused = null;
+  function openCart(){
+    lastFocused = document.activeElement;
+    cartPanel.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    setTimeout(() => closeCartBtn.focus(), 350);
+  }
+  function closeCartPanel(){
+    cartPanel.classList.remove('open');
+    document.body.style.overflow = '';
+    if (lastFocused && typeof lastFocused.focus === 'function') lastFocused.focus();
+  }
+  stickyCart.addEventListener('click', openCart);
+  closeCartBtn.addEventListener('click', closeCartPanel);
+  cartOverlay.addEventListener('click', closeCartPanel);
+
+  /* ============ ORDER TYPE TOGGLE ============ */
+  function updateOrderFields(){
+    if (orderType === 'takeaway'){
+      takeawayFields.style.display = 'block';
+      deliveryFields.style.display = 'none';
+    } else {
+      takeawayFields.style.display = 'none';
+      deliveryFields.style.display = 'block';
+    }
+  }
+
+  deliveryToggle.addEventListener('click', e => {
+    const btn = e.target.closest('button[data-type]');
+    if (!btn) return;
+    orderType = btn.dataset.type;
+    document.querySelectorAll('#deliveryToggle button').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    updateOrderFields();
+  });
+
+  /* ============ WHATSAPP ORDER ============ */
+  whatsappBtn.addEventListener('click', () => {
+    const cartIds = Object.keys(cart).filter(id => cart[id] > 0);
+    if (cartIds.length === 0){ showToast('Your cart is empty', 'fa-shopping-basket'); return; }
+
+    const table = tableNumber.value.trim();
+    const name = customerName.value.trim();
+    const phone = customerPhone.value.trim();
+    const address = customerAddress.value.trim();
+
+    if (orderType === 'takeaway'){
+      if (!table){ showToast('Please enter Table No. or Parcel', 'fa-exclamation-circle'); tableNumber.focus(); return; }
+    } else {
+      if (!name){ showToast('Please enter your name', 'fa-exclamation-circle'); customerName.focus(); return; }
+      if (!phone){ showToast('Please enter your phone number', 'fa-exclamation-circle'); customerPhone.focus(); return; }
+      if (!/^[\d+\-\s()]{6,}$/.test(phone)){ showToast('Enter a valid phone number', 'fa-exclamation-circle'); customerPhone.focus(); return; }
+      if (!address){ showToast('Please enter delivery address', 'fa-exclamation-circle'); customerAddress.focus(); return; }
+    }
+
+    const total = cartIds.reduce((s, id) => {
+      const item = getItemById(id);
+      return s + (item ? item.price * cart[id] : 0);
+    }, 0);
+
+    const lines = cartIds.map(id => {
+      const item = getItemById(id);
+      if (!item) return '';
+      return `• ${item.name} (${item.marathi || ''}) x${cart[id]} = ₹${item.price * cart[id]}`;
+    }).filter(Boolean).join('\n');
+
+    let msg = `*Asha The Veg Treat (Jamkhed) Order*\n\n`;
+    msg += `*Order Type:* ${orderType === 'takeaway' ? 'Dine-in / Takeaway' : 'Home Delivery'}\n`;
+    if (orderType === 'takeaway'){
+      msg += `*Table / Parcel:* ${table}\n`;
+    } else {
+      msg += `*Name:* ${name}\n`;
+      msg += `*Phone:* ${phone}\n`;
+      msg += `*Address:* ${address}\n`;
+    }
+    msg += `\n*Items:*\n${lines}\n\n`;
+    msg += `*Total: ₹${total}*`;
+
+    const url = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(msg);
+    window.open(url, '_blank');
+    showToast('Opening WhatsApp...', 'fa-whatsapp');
+  });
+
+  /* ============ HERO BUTTONS ============ */
+  heroOrderBtn.addEventListener('click', () => {
+    document.getElementById('menuSection').scrollIntoView({ behavior:'smooth', block:'start' });
+    setTimeout(openCart, 450);
+  });
+  heroMenuBtn.addEventListener('click', () => {
+    document.getElementById('menuSection').scrollIntoView({ behavior:'smooth', block:'start' });
+  });
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && cartPanel.classList.contains('open')) closeCartPanel();
+  });
+
+  /* ============ INIT ============ */
+  renderMenu();
+  updateCartUI();
+  updateOrderFields();
+})();
+</script>
+</body>
+</html>
